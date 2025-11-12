@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Fit & ATS Compliance Analyzer",
+  "description": "An intelligent application that analyzes resumes and job descriptions to provide an ATS compliance score, job fit score, and actionable recommendations for improvement. Powered by Gemini, it helps job seekers optimize their resumes for specific roles.",
+  "requestFramePermissions": []
+}
